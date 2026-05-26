@@ -1,0 +1,5 @@
+period,metric,amount_usd_b,range,interpretation,source_id
+2026,Four-hyperscaler capex guidance / estimate,675.0,USD 660B-USD 690B,"AI infrastructure buildout is large enough to pull optical transport, DCI, pluggables, and datacenter switching demand.",KAS_HYPERSCALER_CAPEX_2026
+FYQ3 2026,Microsoft capital expenditures,31.9,Quarterly,Microsoft remained in a heavy cloud and AI infrastructure buildout phase.,MSFT_Q3_FY26
+2026,Worldwide telecom capex change,,-2% YoY forecast,Traditional operator capex is not the same demand pool as hyperscaler AI capex and is a constraint for AI-RAN scaling.,DELLORO_CAPEX_2026
+2026,Telecom capex intensity,,About 18%,Stable capex intensity and stagnant ARPU keep AI-RAN ROI scrutiny high.,DELOITTE_TELCO_2026

@@ -1,0 +1,15 @@
+node_modules/
+
+# Local Office/OneDrive lock files
+~$*
+
+# Intermediate workbook/render artifacts
+outputs/*
+!outputs/
+!outputs/nokia_ai_ran_optical_re_rating_stage_revised.xlsx
+
+# Local caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

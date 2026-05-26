@@ -1,0 +1,8 @@
+stage_code,stage,meaning
+0,Announcement / partnership,Strategic partnership or public commitment; revenue not visible.
+1,Lab test,"Technical test, integration work, or validation outside scaled live-network procurement."
+2,Field trial,Trial or validation in a real network or customer environment.
+3,RFI / RFP,Customer has entered a formal procurement process.
+4,Commercial award,Vendor selected or contract awarded; may still need evidence that AI-RAN is the revenue driver.
+5,Deployment / rollout,Scaled deployment across markets or network footprint has begun.
+6,Revenue contribution disclosed,Company financial disclosure shows identifiable AI-RAN revenue contribution.
